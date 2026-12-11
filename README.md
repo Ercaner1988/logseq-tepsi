@@ -428,7 +428,7 @@ Aşağıdakiler asar okumasına ve birim sınamalara dayanır; çalışan Logseq
 | `logseq-tepsi-uc` | `{ path = "uc" }` |
 | `logseq-tepsi-sistem` | `{ path = "sistem" }` |
 | `logseq-tepsi-logseq` | `{ path = "logseq" }` |
-| `windows-sys` | `{ version = "0.59", features = [` |
+| `windows-sys` | `{ version = "0.59", features = ["Win32_Foundation", "Win32_Security", "Win32_Graphics_Gdi", "Win32_Storage_FileSystem", "Win32_System_Console", "Win32_System_LibraryLoader", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_UI_Accessibility", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }` |
 <!-- kapi-belge:bagimliliklar:end -->
 
 Eklenti (`eklenti/package.json`): `@logseq/libs` `0.3.4`; derleme ve sınama Bun ile.

@@ -1,4 +1,4 @@
-<!-- synced-from: README.md sha256:0e07b19fc1fa247b20771e00b1eb11f66b0655112ab68a935ec4d813b034887e -->
+<!-- synced-from: README.md sha256:94c5d414e6041c54b6b8fc684c4e30bb9b891e964c87cab1bb36248fe733ef94 -->
 
 # logseq-tepsi — Windows Tray Tool and Plugin for Logseq
 
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ercaner1988/logseq-tepsi/releases"><strong>⬇️ Download (Releases)</strong></a> • <a href="#whats-new"><strong>📰 What's New</strong></a> • <a href="eklenti/README.md"><strong>🧩 Plugin</strong></a> • <a href="https://github.com/Ercaner1988/logseq-tepsi/issues"><strong>🐞 Report an issue</strong></a> • <a href="LICENSE"><strong>⚖️ License</strong></a>
+  <a href="https://github.com/Ercaner1988/logseq-tepsi/releases"><strong>⬇️ Download (Releases)</strong></a> • <a href="#whats-new"><strong>📰 What's New</strong></a> • <a href="eklenti/README.en.md"><strong>🧩 Plugin</strong></a> • <a href="https://github.com/Ercaner1988/logseq-tepsi/issues"><strong>🐞 Report an issue</strong></a> • <a href="LICENSE"><strong>⚖️ License</strong></a>
 </p>
 
 > **logseq-tepsi:** When you minimize Logseq, it leaves the taskbar and hides in the system tray (notification area); one click or `Ctrl+Alt+L` brings it back, and `Ctrl+Alt+N` opens a quick note. A Windows tool (Rust) plus a Logseq plugin ("Tepsi", Turkish for "tray").
@@ -122,7 +122,7 @@ The tool never touches the network. It interacts with Logseq only by starting `L
 - **Settings page:** changes the tray tool's settings from inside Logseq (synchronised with the tool through `GET/POST /ayar`).
 - **Last page:** returns to the last viewed page when Logseq starts (stays on the home page if that page was deleted).
 - **Startup check:** warns once if the tool is not running when Logseq starts.
-- Details: [eklenti/README.md](eklenti/README.md) (Turkish).
+- Details: [eklenti/README.en.md](eklenti/README.en.md).
 
 </details>
 
@@ -224,7 +224,7 @@ logseq-tepsi kur
 
 - **Marketplace:** in Logseq, Plugins → Marketplace → "Tepsi" → Install.
 - **Zip:** unpack `logseq-tepsi-v*.zip` from [Releases](https://github.com/Ercaner1988/logseq-tepsi/releases), put the `logseq-tepsi` folder under `~/.logseq/plugins/` and restart Logseq.
-- **From source:** `cd eklenti && sh kur.sh` (builds, tests and copies to `~/.logseq/plugins/logseq-tepsi`). Details: [eklenti/README.md](eklenti/README.md).
+- **From source:** `cd eklenti && sh kur.sh` (builds, tests and copies to `~/.logseq/plugins/logseq-tepsi`). Details: [eklenti/README.en.md](eklenti/README.en.md).
 
 </details>
 
