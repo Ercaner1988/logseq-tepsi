@@ -443,4 +443,4 @@ Eklenti (`eklenti/package.json`): `@logseq/libs` `0.3.4`; derleme ve sınama Bun
 - **0.1.0 — kilitlenme düzeltmesi:** kısayol/tık ile gizle-göster ileti döngüsünü kilitliyordu (küme kilidi `if let` koşulunda tutuluyordu).
 - Tüm sürümler: [Releases](https://github.com/Ercaner1988/logseq-tepsi/releases).
 
-<!-- kapi-belge:kaynak=1bb9fe7266f7988a -->
+<!-- kapi-belge:kaynak=485a758f4663021a -->

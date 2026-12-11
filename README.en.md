@@ -1,4 +1,4 @@
-<!-- synced-from: README.md sha256:94c5d414e6041c54b6b8fc684c4e30bb9b891e964c87cab1bb36248fe733ef94 -->
+<!-- synced-from: README.md sha256:15a12135a6c62586e0f9637e4b5a544808d1ce46277cef57947f7d54198d0952 -->
 
 # logseq-tepsi — Windows Tray Tool and Plugin for Logseq
 
